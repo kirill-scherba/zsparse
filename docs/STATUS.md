@@ -5,8 +5,8 @@
 Initial complete setup (29.12.2026): `zig init` project, Zig CLI, C ABI
 library, wasm module, two Go CLIs (cgo and wazero), tests, benchmark,
 README with illustration, Memory Bank, release workflow.
-**Not committed yet** — awaiting Kirill's review; GitHub repo
-`kirill-scherba/zsparse` does not exist yet.
+Committed as `710a57c`, pushed to `kirill-scherba/zsparse`, tagged
+`v0.1.0`; CI build + release succeeded (release assets published).
 
 ## Milestones
 
@@ -18,7 +18,8 @@ README with illustration, Memory Bank, release workflow.
 | 2026-12-29 | `go/cgo` and `go/wasm` CLIs with identical CLI contract | done |
 | 2026-12-29 | `scripts/build.sh`, `tests/cli.sh`, `bench/bench.py` | done |
 | 2026-12-29 | README + `docs/zsparse.png` + Memory Bank | done |
-| 2026-12-29 | `.github/workflows/release.yml` (tag build + release) | done, not pushed |
+| 2026-12-29 | `.github/workflows/release.yml` (tag build + release) | done |
+| 2026-12-29 | commit `710a57c`, tag `v0.1.0`, GitHub repo `kirill-scherba/zsparse`, CI release published | done |
 
 ## Verification
 
@@ -35,7 +36,6 @@ README with illustration, Memory Bank, release workflow.
 
 - Wasm module compiled with `-Doptimize=ReleaseSafe -Dstrip=true`; rebuild
   required before `go build` in `go/wasm` (script does it).
-- No git repository initialized in `zstudy/zsparse`; no GitHub remote yet.
 - Benchmark is wall-clock subprocess timing (startup included); wasm
   numbers dominated by linear-memory copy on 53 MB.
 - cgo CLI links static library from `zig-out/lib/` by relative `${SRCDIR}`
