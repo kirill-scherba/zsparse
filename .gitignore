@@ -1,0 +1,4 @@
+.zig-cache
+zig-out
+go/wasm/zsparse.wasm
+bench/corpus.txt
